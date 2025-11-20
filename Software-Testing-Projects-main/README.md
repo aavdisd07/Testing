@@ -6,11 +6,11 @@ Table of Contents
     Introduction
     Manual Testing Projects
         Project 1: E-commerce Website Testing
-        Project 2: Banking Application Testing
+        
     Automation Testing Projects
-        Project 1: Selenium WebDriver
+       
         Project 2: API Testing with Postman
-        Project 3: Performance Testing with JMeter
+      
     Setup and Installation
     Contributing
     License
